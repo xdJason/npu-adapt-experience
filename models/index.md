@@ -18,5 +18,6 @@ okf_version: "0.1"
 * [internimage](internimage/)
 * [maptr](maptr/) - 架构关联，包含行车和泊车地图预标注定制工程。
 * [occ-ptv3](occ-ptv3/)
+* [pi05](pi05/)
 * [smolvla](smolvla/)
 * [yolo26](yolo26/) - YOLO26-seg 多光谱分割模型的 NPU 训练适配经验。
