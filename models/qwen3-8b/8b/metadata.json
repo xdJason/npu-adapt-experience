@@ -1,0 +1,15 @@
+{
+  "schema_version": 2,
+  "model": {
+    "slug": "qwen3-8b",
+    "name": "Qwen3-8B"
+  },
+  "version": {
+    "slug": "8b"
+  },
+  "targets": {
+    "atlas-900-a3-ascend-910c": {
+      "display": "Atlas 900 A3 SuperPoD / Ascend 910C"
+    }
+  }
+}
